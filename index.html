@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nexus — 3D Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <canvas id="webgl"></canvas>
+
+    <div id="overlay">
+      <nav>
+        <div class="logo">NEXUS</div>
+        <ul class="nav-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <section class="hero">
+        <h1 class="hero-title">
+          <span class="line">Build the</span>
+          <span class="line accent">Future</span>
+        </h1>
+        <p class="hero-sub">Immersive 3D experiences crafted with WebGL</p>
+        <button class="cta">Explore</button>
+      </section>
+
+      <section class="features" id="features">
+        <div class="feature-card">
+          <h3>Real-time Rendering</h3>
+          <p>60fps WebGL graphics powered by GPU acceleration</p>
+        </div>
+        <div class="feature-card">
+          <h3>Interactive Physics</h3>
+          <p>Objects respond to your cursor in real time</p>
+        </div>
+        <div class="feature-card">
+          <h3>Scroll Driven</h3>
+          <p>The 3D scene evolves as you navigate</p>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <h2>Designed for Impact</h2>
+        <p>True 3D websites push beyond flat design into spatial experiences that captivate and convert.</p>
+      </section>
+
+      <footer id="contact">
+        <p>© 2026 Nexus — Built with Three.js + Vite</p>
+      </footer>
+    </div>
+
+    <div id="loader">
+      <div class="loader-bar"></div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
